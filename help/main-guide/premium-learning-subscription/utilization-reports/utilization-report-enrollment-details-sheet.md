@@ -47,4 +47,4 @@ ht-degree: 0%
 - 每一列=一個課程註冊，而非一個學習者。 有3個課程的學習者會出現3次。
 - 自控進度列一律會顯示「類別傳送狀態」、「出席情況」、「類別開始/結束」和「時區」的空白 — 這些欄只會套用至即時工作階段。
 
-**這裡未列出問題？** [連絡我們](https://experienceleague.adobe.com/support/v2/en/open-case)。
+**這裡未列出問題？** [連絡我們](https://experienceleague.adobe.com/support/v2/en/open-case?lang=zh-Hant)。
