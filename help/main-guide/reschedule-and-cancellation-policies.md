@@ -1,15 +1,16 @@
 ---
 title: 重新排程與取消原則
 description: 瞭解如何取消或重新排程同類群組或課程註冊。 在您取消註冊之前，請檢閱套用的原則。
+hold: true
 product_v2:
   - id: dcfc91be-f1ae-5a16-961d-a05847361ced
     internal-label: Premium Learning
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: ea8aef57af35db4bf6c0feeadc30990abbc7eb48
+source-git-commit: a767aca02eae9d0aaf54d84aca075333516a3396
 workflow-type: tm+mt
-source-wordcount: '152'
+source-wordcount: '153'
 ht-degree: 0%
 ---
 
@@ -33,4 +34,4 @@ ht-degree: 0%
 
 請瀏覽[條款及條件](/help/main-guide/terms-and-conditions.md)，以取得有關重新排程、取消和不顯示原則的完整資訊。
 
-**這裡未列出問題？** [連絡我們](https://adobe.service-now.com/adls?category=5)。
+**這裡未列出問題？** [連絡我們](https://experienceleague.adobe.com/support/v2/en/open-case?lang=zh-Hant)。

@@ -1,15 +1,16 @@
 ---
 title: 同類群組即時工作階段的系統需求
 description: 使用Adobe Connect設定指南、硬體與軟體需求以及技術支援資源，為同類群組即時會議做好準備。
+hold: true
 product_v2:
   - id: dcfc91be-f1ae-5a16-961d-a05847361ced
     internal-label: Premium Learning
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: f3bad68f1a3da076d6409bccd1b7c48fdfb11c21
+source-git-commit: a767aca02eae9d0aaf54d84aca075333516a3396
 workflow-type: tm+mt
-source-wordcount: '356'
+source-wordcount: '369'
 ht-degree: 0%
 ---
 
@@ -52,5 +53,4 @@ a)如果已安裝案頭應用程式，而您遇到問題，請解除安裝Adobe 
 >
 >請勿登入。 請直接測試您是否可以存取瀏覽器中的連結，而不需要貴公司的網路進行封鎖。 您可能會看到訊息「您的Adobe ID未連結至Adobe Experience Cloud解決方案帳戶」，這如預期所示。 此連結並非供學習者事先存取任何內容。 在課程的第一天，您的講師將提供登入的認證。
 
-
-
+**這裡未列出問題？** [連絡我們](https://experienceleague.adobe.com/support/v2/en/open-case?lang=zh-Hant)。

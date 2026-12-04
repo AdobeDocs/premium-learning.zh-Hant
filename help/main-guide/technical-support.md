@@ -1,15 +1,16 @@
 ---
 title: 存取培訓時遇到技術問題
 description: 瞭解培訓存取問題、Adobe Connect效能問題、會議室存取、隨選內容播放和沙箱環境的步驟和支援資源。
+hold: true
 product_v2:
   - id: dcfc91be-f1ae-5a16-961d-a05847361ced
     internal-label: Premium Learning
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 07e74cd68f8d271c42b40fb554a773391e0ad0ed
+source-git-commit: a767aca02eae9d0aaf54d84aca075333516a3396
 workflow-type: tm+mt
-source-wordcount: '771'
+source-wordcount: '774'
 ht-degree: 0%
 ---
 需要啟動會議室或內容的協助嗎？ 您的課堂體驗現在發生問題了嗎？
@@ -65,14 +66,14 @@ ht-degree: 0%
 
 ## 播放隨選視訊時發生問題（無法載入、播放器卡住、模組遺失等）。 該怎麼辦？
 
-如果您嘗試清除瀏覽器快取失敗，請[連絡我們](https://adobe.service-now.com/adls?category=6)並提供熒幕擷圖、隨選課程標題和問題說明。
+如果您嘗試清除瀏覽器快取失敗，請[連絡我們](https://experienceleague.adobe.com/support/v2/en/open-case?lang=zh-Hant)並提供熒幕擷圖、隨選課程標題和問題說明。
 
 ## 我的沙箱環境發生問題。
 
-如果您的沙箱環境已完成布建，但您遇到存取問題，請[聯絡我們的環境支援團隊](https://adobe.service-now.com/adls?category=26)。
+如果您的沙箱環境已完成布建，但您遇到存取問題，請[聯絡我們的環境支援團隊](https://experienceleague.adobe.com/support/v2/en/open-case?lang=zh-Hant)。
 
 ## 電子郵件傳遞能力提示
 
 學習電子郵件和行事曆邀請是從[plsnore@adobe.com](mailto:plsnore@adobe.com) （無回覆地址）傳送。 為確保您收到重要更新，請將此電子郵件地址新增至您的連絡人或安全的寄件者清單。 如果您認為已錯過電子郵件，請檢查您的垃圾郵件或垃圾郵件資料夾，以及任何篩選的收件匣標籤（例如Outlook中的&#x200B;**[!UICONTROL 其他]**&#x200B;標籤）。
 
-這裡未列出問題？ [連絡我們](https://adobe.service-now.com/adls?category=6)。
+**這裡未列出問題？** [連絡我們](https://experienceleague.adobe.com/support/v2/en/open-case?lang=zh-Hant)。
