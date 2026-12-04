@@ -1,11 +1,12 @@
 ---
 user-guide-title: Premium Learning說明中心
 user-guide-description: 尋找有關Premium Learning的答案，包括訂閱權益和續約、同類群組與現場講師課程準備、系統需求、重新排程與取消，以及技術支援。
+hold: true
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
 autotag-review: '2026-10-28T16:28:39.221Z'
-source-git-commit: ea8aef57af35db4bf6c0feeadc30990abbc7eb48
+source-git-commit: a767aca02eae9d0aaf54d84aca075333516a3396
 workflow-type: tm+mt
 source-wordcount: '146'
 ht-degree: 3%
@@ -40,5 +41,5 @@ ht-degree: 3%
     - [準備即時講師課程](/help/main-guide/live-instructor-course-readiness/course-preparation/prepare-for-live-instructor-course.md)
     - [加入即時講師課程工作階段](/help/main-guide/live-instructor-course-readiness/course-preparation/join-live-instructor-course-session.md)
   - 系統需求 {#lic-system-requirements}
-    - [即時講師課程系統需求](/help/main-guide/live-instructor-course-readiness/system-requirements/live-instructor-course-system-requirements.md)
+    - [即時課程的系統需求](/help/main-guide/live-instructor-course-readiness/system-requirements/live-instructor-course-system-requirements.md)
     - [依解決方案列出的其他系統需求](/help/main-guide/live-instructor-course-readiness/system-requirements/additional-system-requirements-by-solution.md)

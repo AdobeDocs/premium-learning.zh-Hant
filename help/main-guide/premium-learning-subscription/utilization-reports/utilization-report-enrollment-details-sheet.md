@@ -1,15 +1,16 @@
 ---
 title: 瞭解您的註冊詳細資訊表
 description: 瞭解如何解讀學習使用情況報告的註冊詳細資料表中的欄位。
+hold: true
 product_v2:
   - id: dcfc91be-f1ae-5a16-961d-a05847361ced
     internal-label: Premium Learning
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: f3bad68f1a3da076d6409bccd1b7c48fdfb11c21
+source-git-commit: a767aca02eae9d0aaf54d84aca075333516a3396
 workflow-type: tm+mt
-source-wordcount: '403'
+source-wordcount: '404'
 ht-degree: 0%
 ---
 
@@ -46,4 +47,4 @@ ht-degree: 0%
 - 每一列=一個課程註冊，而非一個學習者。 有3個課程的學習者會出現3次。
 - 自控進度列一律會顯示「類別傳送狀態」、「出席情況」、「類別開始/結束」和「時區」的空白 — 這些欄只會套用至即時工作階段。
 
-**這裡未列出問題？ [連絡我們](https://adobe.service-now.com/adls?category=9)。**
+**這裡未列出問題？** [連絡我們](https://experienceleague.adobe.com/support/v2/en/open-case)。

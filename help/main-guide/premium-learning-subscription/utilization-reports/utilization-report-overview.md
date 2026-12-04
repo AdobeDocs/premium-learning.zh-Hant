@@ -1,6 +1,7 @@
 ---
 title: 使用率報表概述
 description: 瞭解Premium Learning訂閱使用量報告，包括報告存取權、可用的歷史資料，以及先前報告的變更。
+hold: true
 autotag-review: '2026-10-19T15:42:56.241Z'
 TQID: 'https://experienceleague.adobe.com/DKaonydya8AzyNltcvU-gTpn8HmWIrt8mN0hDZTqZwM'
 product_v2:
@@ -9,9 +10,9 @@ product_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: f3bad68f1a3da076d6409bccd1b7c48fdfb11c21
+source-git-commit: a767aca02eae9d0aaf54d84aca075333516a3396
 workflow-type: tm+mt
-source-wordcount: '318'
+source-wordcount: '246'
 ht-degree: 0%
 ---
 
@@ -30,14 +31,12 @@ ht-degree: 0%
 
 ## 每個月報表包含多少歷史資料？
 
-每個月報表都是累積式的，並且從2026年6月開始包含所有可用資料。 未來的每一份報告都會以上一份報告為基礎，因此您可以在單一報告中檢視過去和目前的學習活動。 2026年6月標誌著轉換至目前的學習平台，因此來自舊平台的資料不會納入這些報表中。
-
-## 為何報表不包含2026年6月前的資料？
-
-每月使用報告包含目前學習平台的資料，從2026年6月開始。 舊版平台的歷史資料可在個別報告中使用。 企業連絡人可以透過[連絡我們](https://adobe.service-now.com/adls?category=10)來要求復本。
+每個月報表都是累積的。 未來的每一份報告都會以上一份報告為基礎，因此您可以在單一報告中檢視過去和目前的學習活動。
 
 ## 新的使用率報告為何與先前的報告不同？
 
 新的使用報告產生自我們目前的學習平台，該平台使用與舊版平台不同的資料模型。 因此，某些欄位和資料點已變更。
 
 更新的報告也包含其他先前未提供的深入分析，例如更詳細的完成資訊和學習者不秀的可見度，為您提供組織學習活動的更全面檢視。
+
+**這裡未列出問題？** [連絡我們](https://experienceleague.adobe.com/support/v2/en/open-case)。
