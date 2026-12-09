@@ -1,14 +1,13 @@
 ---
 title: 重新排程與取消原則
 description: 瞭解如何取消或重新排程同類群組或課程註冊。 在您取消註冊之前，請檢閱套用的原則。
-hold: true
 product_v2:
   - id: dcfc91be-f1ae-5a16-961d-a05847361ced
     internal-label: Premium Learning
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: a767aca02eae9d0aaf54d84aca075333516a3396
+source-git-commit: 8800be8ddba2233bee924e6c12fca9ce1d064cb4
 workflow-type: tm+mt
 source-wordcount: '153'
 ht-degree: 0%
