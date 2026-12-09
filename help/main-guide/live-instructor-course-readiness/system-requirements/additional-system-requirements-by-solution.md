@@ -1,7 +1,6 @@
 ---
 title: 依解決方案列出的其他系統需求
 description: 檢閱特定解決方案的其他系統需求。
-hold: true
 autotag-review: '2026-10-12T16:22:41.915Z'
 TQID: 'https://experienceleague.adobe.com/EBrmc-CFkCnw6k2MS692tpo8c29vbhgKOWfe-sEfwHQ'
 product_v2:
@@ -12,7 +11,7 @@ topic_v2:
     internal-label: Accessibility
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: a767aca02eae9d0aaf54d84aca075333516a3396
+source-git-commit: 8800be8ddba2233bee924e6c12fca9ce1d064cb4
 workflow-type: tm+mt
 source-wordcount: '292'
 ht-degree: 2%
@@ -55,7 +54,7 @@ Campaign使用者端是僅限Windows的應用程式。 如果您沒有安裝Camp
 
 建議您下載並安裝這些Chrome擴充功能：
 
-* [Adobe Experience Platform Debugger](https://experienceleague.adobe.com/zh-hant/docs/experience-platform/debugger/home)
+* [Adobe Experience Platform Debugger](https://experienceleague.adobe.com/en/docs/experience-platform/debugger/home)
 * [Adobe Target視覺化體驗撰寫器](https://chromewebstore.google.com/detail/adobe-experience-cloud-vi/kgmjjkfjacffaebgpkpcllakjifppnca?pli=1)
 
-**這裡未列出問題？** [連絡我們](https://experienceleague.adobe.com/support/v2/en/open-case?lang=zh-Hant)。
+**這裡未列出問題？** [連絡我們](https://experienceleague.adobe.com/support/v2/en/open-case)。

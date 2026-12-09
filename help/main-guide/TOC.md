@@ -1,12 +1,11 @@
 ---
 user-guide-title: Premium Learning說明中心
 user-guide-description: 尋找有關Premium Learning的答案，包括訂閱權益和續約、同類群組與現場講師課程準備、系統需求、重新排程與取消，以及技術支援。
-hold: true
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
 autotag-review: '2026-10-28T16:28:39.221Z'
-source-git-commit: a767aca02eae9d0aaf54d84aca075333516a3396
+source-git-commit: 8800be8ddba2233bee924e6c12fca9ce1d064cb4
 workflow-type: tm+mt
 source-wordcount: '146'
 ht-degree: 3%
