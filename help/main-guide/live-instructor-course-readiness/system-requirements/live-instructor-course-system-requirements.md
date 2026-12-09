@@ -19,7 +19,7 @@ ht-degree: 0%
 即時工作階段將使用Adobe Connect進行。 請務必依照這些查核點操作，協助避免即時工作階段期間發生技術問題：
 
 1. 執行此[診斷測試](https://training.adobeconnect.com/common/help/en/support/meeting_test.htm)，以確保Adobe Connect在您的系統上正常運作。
-1. 請查閱Adobe Connect的[技術規格](https://helpx.adobe.com/adobe-connect/connect-tech-spec/12-10-technical-specifications.html)。
+1. 請查閱Adobe Connect的[技術規格](https://helpx.adobe.com/tw/adobe-connect/connect-tech-spec/12-10-technical-specifications.html)。
 1. 您可以透過瀏覽器或案頭應用程式加入Adobe Connect。 如果案頭應用程式已安裝且您遇到問題，請解除安裝Adobe Connect應用程式，然後使用[這裡](https://helpx.adobe.com/in/adobe-connect/connect-downloads-updates.html)提供的最新版本重新安裝它。
 
 您會在行事曆邀請中找到個人化的虛擬會議室連結。 在訓練當天，我們建議在課程開始前5-10分鐘啟動連結。
@@ -48,4 +48,4 @@ ht-degree: 0%
 >
 >請勿登入。 請直接測試您是否可以存取瀏覽器中的連結，而不需要貴公司的網路進行封鎖。 您可能會看到「您的Adobe ID未連結至Adobe Experience Cloud解決方案帳戶」訊息（如預期）。 這些連結的用途是讓學習者能夠在您上課之前預先存取任何內容。 在課程的第一天，您的講師將提供登入的認證。
 
-**這裡未列出問題？** [連絡我們](https://experienceleague.adobe.com/support/v2/en/open-case)。
+**這裡未列出問題？** [連絡我們](https://experienceleague.adobe.com/support/v2/en/open-case?lang=zh-Hant)。
