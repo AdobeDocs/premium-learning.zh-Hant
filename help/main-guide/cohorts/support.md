@@ -7,9 +7,9 @@ product_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 8800be8ddba2233bee924e6c12fca9ce1d064cb4
+source-git-commit: 87bd2b7beefaf04cc23012c19864ec44c6be641c
 workflow-type: tm+mt
-source-wordcount: '312'
+source-wordcount: '311'
 ht-degree: 0%
 ---
 
@@ -41,9 +41,9 @@ ht-degree: 0%
 
 ## 我的環境發生問題。
 
-您可在同類群組第一天存取沙箱環境。
+我們會在同類群組開始前24小時提供您存取沙箱環境的許可權。
 
-如果您在進行同類群組活動時發生任何環境問題，[請連絡我們](https://experienceleague.adobe.com/support/v2/en/open-case?lang=zh-Hant)，並提供您遇到的問題的詳細說明。
+如果您在進行同類群組活動時發生任何環境問題，[請連絡我們](https://experienceleague.adobe.com/support/v2/zh-hant/open-case)，並提供您遇到的問題的詳細說明。
 
 ## Adobe Connect發生問題。
 
