@@ -43,4 +43,4 @@ ht-degree: 0%
 
 對於符合Adobe認證的同類群組，我們也會提供提示和指引，協助您準備相關的認證考試。
 
-同類群組完成徽章將於[我的成就](https://experienceleague.adobe.com/en/premium/my-achievements)中提供。
+同類群組完成徽章將於[我的成就](https://experienceleague.adobe.com/zh-hant/premium/my-achievements)中提供。
