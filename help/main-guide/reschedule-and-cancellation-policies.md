@@ -33,4 +33,4 @@ ht-degree: 0%
 
 請瀏覽[條款及條件](/help/main-guide/terms-and-conditions.md)，以取得有關重新排程、取消和不顯示原則的完整資訊。
 
-**這裡未列出問題？** [連絡我們](https://experienceleague.adobe.com/support/v2/en/open-case?lang=zh-Hant)。
+**這裡未列出問題？** [連絡我們](https://experienceleague.adobe.com/support/v2/zh-hant/open-case)。

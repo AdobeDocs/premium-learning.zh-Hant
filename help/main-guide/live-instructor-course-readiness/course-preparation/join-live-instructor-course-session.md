@@ -33,4 +33,4 @@ ht-degree: 0%
    >
    >會議室在開始時間前15分鐘即可使用。
 
-**這裡未列出問題？** [連絡我們](https://experienceleague.adobe.com/support/v2/en/open-case?lang=zh-Hant)。
+**這裡未列出問題？** [連絡我們](https://experienceleague.adobe.com/support/v2/zh-hant/open-case)。

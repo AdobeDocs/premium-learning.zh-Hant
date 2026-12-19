@@ -57,4 +57,4 @@ Campaign使用者端是僅限Windows的應用程式。 如果您沒有安裝Camp
 * [Adobe Experience Platform Debugger](https://experienceleague.adobe.com/zh-hant/docs/experience-platform/debugger/home)
 * [Adobe Target視覺化體驗撰寫器](https://chromewebstore.google.com/detail/adobe-experience-cloud-vi/kgmjjkfjacffaebgpkpcllakjifppnca?pli=1)
 
-**這裡未列出問題？** [連絡我們](https://experienceleague.adobe.com/support/v2/en/open-case?lang=zh-Hant)。
+**這裡未列出問題？** [連絡我們](https://experienceleague.adobe.com/support/v2/zh-hant/open-case)。
