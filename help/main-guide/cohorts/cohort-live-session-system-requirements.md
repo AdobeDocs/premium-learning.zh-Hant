@@ -52,4 +52,4 @@ a)如果已安裝案頭應用程式，而您遇到問題，請解除安裝Adobe 
 >
 >請勿登入。 請直接測試您是否可以存取瀏覽器中的連結，而不需要貴公司的網路進行封鎖。 您可能會看到訊息「您的Adobe ID未連結至Adobe Experience Cloud解決方案帳戶」，這如預期所示。 此連結並非供學習者事先存取任何內容。 在課程的第一天，您的講師將提供登入的認證。
 
-**這裡未列出問題？** [連絡我們](https://experienceleague.adobe.com/support/v2/en/open-case?lang=zh-Hant)。
+**這裡未列出問題？** [連絡我們](https://experienceleague.adobe.com/support/v2/zh-hant/open-case)。

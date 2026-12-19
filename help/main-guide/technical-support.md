@@ -65,14 +65,14 @@ ht-degree: 0%
 
 ## 播放隨選視訊時發生問題（無法載入、播放器卡住、模組遺失等）。 該怎麼辦？
 
-如果您嘗試清除瀏覽器快取失敗，請[連絡我們](https://experienceleague.adobe.com/support/v2/en/open-case?lang=zh-Hant)並提供熒幕擷圖、隨選課程標題和問題說明。
+如果您嘗試清除瀏覽器快取失敗，請[連絡我們](https://experienceleague.adobe.com/support/v2/zh-hant/open-case)並提供熒幕擷圖、隨選課程標題和問題說明。
 
 ## 我的沙箱環境發生問題。
 
-如果您的沙箱環境已完成布建，但您遇到存取問題，請[聯絡我們的環境支援團隊](https://experienceleague.adobe.com/support/v2/en/open-case?lang=zh-Hant)。
+如果您的沙箱環境已完成布建，但您遇到存取問題，請[聯絡我們的環境支援團隊](https://experienceleague.adobe.com/support/v2/zh-hant/open-case)。
 
 ## 電子郵件傳遞能力提示
 
 學習電子郵件和行事曆邀請是從[plsnore@adobe.com](mailto:plsnore@adobe.com) （無回覆地址）傳送。 為確保您收到重要更新，請將此電子郵件地址新增至您的連絡人或安全的寄件者清單。 如果您認為已錯過電子郵件，請檢查您的垃圾郵件或垃圾郵件資料夾，以及任何篩選的收件匣標籤（例如Outlook中的&#x200B;**[!UICONTROL 其他]**&#x200B;標籤）。
 
-**這裡未列出問題？** [連絡我們](https://experienceleague.adobe.com/support/v2/en/open-case?lang=zh-Hant)。
+**這裡未列出問題？** [連絡我們](https://experienceleague.adobe.com/support/v2/zh-hant/open-case)。

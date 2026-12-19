@@ -38,4 +38,4 @@ ht-degree: 0%
 
 更新的報告也包含其他先前未提供的深入分析，例如更詳細的完成資訊和學習者不秀的可見度，為您提供組織學習活動的更全面檢視。
 
-**這裡未列出問題？** [連絡我們](https://experienceleague.adobe.com/support/v2/en/open-case?lang=zh-Hant)。
+**這裡未列出問題？** [連絡我們](https://experienceleague.adobe.com/support/v2/zh-hant/open-case)。
